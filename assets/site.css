@@ -122,3 +122,19 @@ a.button.secondary:hover { border-color: var(--ochre-light); color: var(--ochre-
 .reader-pages { display: grid; gap: 1rem; max-width: 52rem; }
 .reader-page { width: 100%; background: #fff; border-radius: 0.25rem; overflow: hidden; box-shadow: 0 0.5rem 2rem rgba(0, 0, 0, 0.4); }
 .reader-page canvas { display: block; width: 100%; height: auto; }
+
+.follow { margin: 3rem 0 2rem; padding: 1.75rem 1.5rem; max-width: 44rem; background: var(--humus); border-radius: 0.75rem; border-top: 0; }
+.follow h2 { margin: 0 0 0.75rem; font-size: 1.5rem; color: var(--limestone); }
+.follow p { margin: 0 0 1.25rem; }
+.follow .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.75rem; }
+.follow label { display: grid; gap: 0.35rem; font-size: 0.875rem; color: var(--ash-light); }
+.follow input[type="text"], .follow input[type="email"] { font: inherit; font-size: 1rem; color: var(--limestone); background: var(--peat); border: 1px solid var(--ash); border-radius: 0.5rem; padding: 0.7rem 0.8rem; }
+.follow input:focus-visible { outline: 2px solid var(--ochre); outline-offset: 1px; }
+.follow .consent { display: flex; gap: 0.6rem; align-items: flex-start; margin: 1rem 0; font-size: 0.9375rem; color: var(--limestone); }
+.follow .consent input { margin-top: 0.3rem; accent-color: var(--ochre); width: 1rem; height: 1rem; flex: none; }
+.follow button { font: inherit; font-weight: 600; padding: 0.8rem 1.4rem; border: 0; border-radius: 0.5rem; background: var(--ochre); color: var(--peat); cursor: pointer; }
+.follow button:hover { background: var(--ochre-light); }
+.follow button:disabled { opacity: 0.6; cursor: wait; }
+.follow .small { margin: 1rem 0 0; font-size: 0.8125rem; color: var(--ash-light); }
+.follow .follow-done { margin: 0; font-weight: 600; color: var(--ochre-light); }
+.follow .trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
