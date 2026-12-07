@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="../assets/site.css">
 <meta name="robots" content="noindex">
 <script src="../assets/count.js" defer></script>
+<script src="../assets/follow.js" defer></script>
 </head>
 <body>
 <header class="wrap top">
@@ -61,6 +62,23 @@
   </li>
 </ol>
 
+<section class="follow" id="follow" hidden aria-labelledby="follow-title">
+  <h2 id="follow-title">Follow Nemalia as it gets built</h2>
+  <p>One email at each milestone. First the Ostralis acceptance on 13 December, with its result and the flaws it finds, then version 1 in daily use. What worked, what did not, and what we changed. Nothing else, and you leave in one click.</p>
+  <form class="follow-form" action="BREVO_FORM_URL" method="post" target="_blank">
+    <div class="fields">
+      <label>Name<input type="text" name="NAME_FIELD" autocomplete="name" required maxlength="80"></label>
+      <label>Email<input type="email" name="EMAIL" autocomplete="email" required maxlength="200"></label>
+    </div>
+    <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required> I agree to receive Nemalia's progress updates by email. I can unsubscribe at any time.</label>
+    <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="trap">
+    <input type="hidden" name="locale" value="en">
+    <button type="submit" data-count="follow-submit">Follow the build</button>
+    <p class="small">Your name and email go to Brevo, our email service in France, and are used only for these updates. You will get one email to confirm. <a href="../privacy.html">Privacy</a></p>
+  </form>
+  <p class="follow-done" hidden tabindex="-1">Almost there: check your inbox and confirm your email.</p>
+  <p class="follow-error" hidden>That did not go through. Try again in a moment, or write to <a href="mailto:hello@nemalia.ai">hello@nemalia.ai</a>.</p>
+</section>
 <p class="contact">Questions: <a href="mailto:hello@nemalia.ai">hello@nemalia.ai</a></p>
 <p class="ai-note">This page was written with the help of AI and reviewed by the Nemalia team.</p>
 </main>

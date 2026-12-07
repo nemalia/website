@@ -25,6 +25,7 @@
 <meta name="robots" content="noindex">
 <script src="../../../assets/count.js" defer></script>
 <script type="module" src="../../../assets/reader.mjs"></script>
+<script src="../../../assets/follow.js" defer></script>
 </head>
 <body>
 <!-- French rendering of /reports/model-selection/. The English page is the text (architecture note §6.2). -->
@@ -41,6 +42,23 @@
   <a class="button" href="../../../reports/model-selection.pdf" download="Nemalia-Testing-local-language-models-v2.0.pdf" hreflang="en" data-count="download-model-selection-report">Télécharger le PDF (2,1 Mo)</a>
   <a class="button secondary" href="https://github.com/nemalia/model-bench-2026" data-count="open-model-bench-repo">Scripts et données sur GitHub</a>
 </p>
+<section class="follow" id="suivre" hidden aria-labelledby="follow-title">
+  <h2 id="follow-title">Suivez la construction de Nemalia</h2>
+  <p>Un e-mail à chaque étape. D'abord la recette sur Ostralis le 13 décembre, avec son résultat et les défauts qu'elle révèle, puis la version 1 en usage quotidien. Ce qui a marché, ce qui a échoué, et ce que nous avons changé. Rien d'autre, et vous vous désinscrivez en un clic.</p>
+  <form class="follow-form" action="BREVO_FORM_URL" method="post" target="_blank">
+    <div class="fields">
+      <label>Nom<input type="text" name="NAME_FIELD" autocomplete="name" required maxlength="80"></label>
+      <label>E-mail<input type="email" name="EMAIL" autocomplete="email" required maxlength="200"></label>
+    </div>
+    <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required> J'accepte de recevoir par e-mail les nouvelles de l'avancement de Nemalia. Je peux me désinscrire à tout moment.</label>
+    <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="trap">
+    <input type="hidden" name="locale" value="fr">
+    <button type="submit" data-count="follow-submit">Suivre la construction</button>
+    <p class="small">Votre nom et votre e-mail sont transmis à Brevo, notre service d'e-mail en France, et servent uniquement à ces nouvelles. Vous recevrez un e-mail de confirmation. <a href="../../confidentialite.html">Confidentialité</a></p>
+  </form>
+  <p class="follow-done" hidden tabindex="-1">C'est presque fini : ouvrez votre boîte mail et confirmez votre adresse.</p>
+  <p class="follow-error" hidden>L'inscription n'est pas passée. Réessayez dans un instant, ou écrivez à <a href="mailto:hello@nemalia.ai">hello@nemalia.ai</a>.</p>
+</section>
 <section class="reader" data-pdf="../../../reports/model-selection.pdf" data-page-label="Page" data-error-text="Le lecteur n'a pas pu ouvrir le rapport ici. Téléchargez plutôt le PDF." aria-label="Le rapport" lang="en">
   <p class="reader-status" lang="fr">Chargement du rapport…</p>
   <noscript><p lang="fr">Le lecteur a besoin de JavaScript. <a href="../../../reports/model-selection.pdf">Ouvrir le PDF</a>.</p></noscript>

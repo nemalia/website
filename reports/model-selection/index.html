@@ -24,6 +24,7 @@
 <meta name="robots" content="noindex">
 <script src="../../assets/count.js" defer></script>
 <script type="module" src="../../assets/reader.mjs"></script>
+<script src="../../assets/follow.js" defer></script>
 </head>
 <body>
 <header class="wrap top">
@@ -39,6 +40,23 @@
   <a class="button" href="../model-selection.pdf" download="Nemalia-Testing-local-language-models-v2.0.pdf" data-count="download-model-selection-report">Download the PDF (2.1 MB)</a>
   <a class="button secondary" href="https://github.com/nemalia/model-bench-2026" data-count="open-model-bench-repo">Scripts and data on GitHub</a>
 </p>
+<section class="follow" id="follow" hidden aria-labelledby="follow-title">
+  <h2 id="follow-title">Follow Nemalia as it gets built</h2>
+  <p>One email at each milestone. First the Ostralis acceptance on 13 December, with its result and the flaws it finds, then version 1 in daily use. What worked, what did not, and what we changed. Nothing else, and you leave in one click.</p>
+  <form class="follow-form" action="BREVO_FORM_URL" method="post" target="_blank">
+    <div class="fields">
+      <label>Name<input type="text" name="NAME_FIELD" autocomplete="name" required maxlength="80"></label>
+      <label>Email<input type="email" name="EMAIL" autocomplete="email" required maxlength="200"></label>
+    </div>
+    <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required> I agree to receive Nemalia's progress updates by email. I can unsubscribe at any time.</label>
+    <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="trap">
+    <input type="hidden" name="locale" value="en">
+    <button type="submit" data-count="follow-submit">Follow the build</button>
+    <p class="small">Your name and email go to Brevo, our email service in France, and are used only for these updates. You will get one email to confirm. <a href="../../privacy.html">Privacy</a></p>
+  </form>
+  <p class="follow-done" hidden tabindex="-1">Almost there: check your inbox and confirm your email.</p>
+  <p class="follow-error" hidden>That did not go through. Try again in a moment, or write to <a href="mailto:hello@nemalia.ai">hello@nemalia.ai</a>.</p>
+</section>
 <section class="reader" data-pdf="../model-selection.pdf" data-page-label="Page" data-error-text="The reader could not open the report here. Download the PDF instead." aria-label="The report">
   <p class="reader-status">Loading the report…</p>
   <noscript><p>The reader needs JavaScript. <a href="../model-selection.pdf">Open the PDF</a>.</p></noscript>
