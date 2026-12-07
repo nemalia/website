@@ -9,23 +9,35 @@ if (root) {
   const status = root.querySelector(".reader-status");
   const pages = root.querySelector(".reader-pages");
   const label = root.dataset.pageLabel || "Page";
+  const max = Number(root.dataset.maxPages) || Infinity;
+  const more = root.querySelector(".reader-more");
   root.classList.add("is-js");
   try {
     const doc = await pdfjs.getDocument({ url: root.dataset.pdf }).promise;
     const first = await doc.getPage(1);
     const ratio = first.getViewport({ scale: 1 }).height / first.getViewport({ scale: 1 }).width;
     const slots = [];
-    for (let n = 1; n <= doc.numPages; n++) {
+    const shown = Math.min(doc.numPages, max);
+    for (let n = 1; n <= shown; n++) {
       const slot = document.createElement("div");
       slot.className = "reader-page";
       slot.style.aspectRatio = `1 / ${ratio}`;
       slot.setAttribute("role", "img");
       slot.setAttribute("aria-label", `${label} ${n} / ${doc.numPages}`);
+      if (n === shown && shown < doc.numPages) slot.classList.add("is-last-preview");
       slot.dataset.page = String(n);
       pages.appendChild(slot);
       slots.push(slot);
     }
     status.hidden = true;
+    if (more && shown < doc.numPages) {
+      for (const el of more.querySelectorAll("*")) {
+        if (el.children.length === 0 && el.textContent.includes("__")) {
+          el.textContent = el.textContent.replace("__N__", String(shown)).replace("__TOTAL__", String(doc.numPages));
+        }
+      }
+      more.hidden = false;
+    }
 
     const draw = async (slot) => {
       if (slot.dataset.drawn) return;
