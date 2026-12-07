@@ -12,6 +12,7 @@
 <link rel="icon" href="../../assets/sign/lettermark-on-dark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/site.css">
 <meta name="robots" content="noindex">
+<script src="../../assets/count.js" defer></script>
 </head>
 <body>
 <!-- French rendering of /progress/. The English page is the text (architecture note §6.2). -->
@@ -38,10 +39,13 @@
     <p class="when"><span class="state">Fait</span><time datetime="2026-12-04">4 décembre 2026</time></p>
     <h3>Le modèle de rédaction est choisi</h3>
     <p>La version 1 rédige avec un modèle à poids ouverts. Il a été choisi par un banc d'essai, sur les tâches que la version 1 doit accomplir, en français et en anglais, selon des critères de réussite fixés avant le premier essai.</p>
-    <p class="report">Le rapport du banc d'essai sera publié ici une fois ses dernières vérifications faites.</p>
-    <!-- REPORT: replace the paragraph above with:
-    <p class="report"><a href="../../reports/model-selection.pdf" hreflang="en">Lire le rapport du banc d'essai</a> (PDF, en anglais, CC BY 4.0)</p>
-    -->
+    <a class="card" href="../rapports/choix-du-modele/">
+      <span class="kind">Rapport · en anglais</span>
+      <span class="title" lang="en">Testing local language models: benchmark report</span>
+      <span class="meta">Rapport technique, version 2.0, décembre 2026 · CC BY 4.0</span>
+      <span class="go">Lire le rapport</span>
+    </a>
+    <p class="report">Scripts et données : <a href="https://github.com/nemalia/model-bench-2026">github.com/nemalia/model-bench-2026</a></p>
   </li>
   <li>
     <p class="when"><span class="state">À venir</span><time datetime="2026-12-13">13 décembre 2026</time></p>
