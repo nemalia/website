@@ -138,3 +138,10 @@ a.button.secondary:hover { border-color: var(--ochre-light); color: var(--ochre-
 .follow .small { margin: 1rem 0 0; font-size: 0.8125rem; color: var(--ash-light); }
 .follow .follow-done { margin: 0; font-weight: 600; color: var(--ochre-light); }
 .follow .trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+.reader-page.is-last-preview { position: relative; }
+.reader-page.is-last-preview::after { content: ""; position: absolute; inset: auto 0 0 0; height: 22%; background: linear-gradient(to bottom, rgba(20, 17, 14, 0), var(--peat) 95%); pointer-events: none; }
+.reader-more { max-width: 52rem; margin-top: 0; padding: 2rem 1.5rem 0.5rem; text-align: center; }
+.reader-more h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 0 0 0.75rem; }
+.reader-more p { margin-left: auto; margin-right: auto; }
+.reader-more .actions { justify-content: center; margin: 1.5rem auto 0.5rem; }
