@@ -145,3 +145,46 @@ a.button.secondary:hover { border-color: var(--ochre-light); color: var(--ochre-
 .reader-more h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 0 0 0.75rem; }
 .reader-more p { margin-left: auto; margin-right: auto; }
 .reader-more .actions { justify-content: center; margin: 1.5rem auto 0.5rem; }
+
+/* Full site (NEM-70) */
+header.top { gap: 1rem 2rem; flex-wrap: wrap; }
+header.top .home { flex: none; }
+nav.main { display: flex; flex-wrap: wrap; gap: 0.35rem 1.4rem; font-size: 0.9375rem; margin-left: auto; }
+nav.main a { color: var(--limestone); text-decoration: none; }
+nav.main a:hover { color: var(--ochre-light); }
+nav.main a[aria-current="page"] { color: var(--ochre-light); text-decoration: underline; text-decoration-thickness: 1px; }
+.page-head { padding: 4.5rem 1.25rem 3.5rem; }
+.page-head h1 { font-size: clamp(2.25rem, 5.5vw, 4rem); max-width: 52rem; }
+.page-head .lead { max-width: var(--measure); font-size: 1.25rem; margin: 1.75rem 0 0; }
+section h2 { max-width: 46rem; margin-bottom: 1.25rem; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 1rem 3rem; align-items: start; }
+.split h2 { margin-bottom: 0; }
+.split p:first-child { margin-top: 0; }
+.roles .ask, .line-s { font-family: "Archivo", sans-serif; font-stretch: 90%; font-weight: 600; color: var(--ochre-light); }
+.three .ask { margin-top: 1rem; }
+.three .line-s { margin: 0 0 0.6rem; }
+.three h3 + p.line-s { margin-top: 0; }
+.three div p + p { margin-top: 0.6rem; }
+.aside { color: var(--ash-light); font-size: 0.9375rem; margin-top: 1.5rem; }
+.more a { font-weight: 600; text-decoration: none; }
+.more a::after { content: " →"; }
+.rules, .chain { max-width: 44rem; padding-left: 1.25rem; margin: 1.5rem 0; }
+.rules li, .chain li { margin: 0 0 0.85rem; padding-left: 0.25rem; }
+.rules li::marker { color: var(--ochre); }
+.chain li::marker { color: var(--ochre-light); font-family: "Archivo", sans-serif; font-weight: 600; }
+table.grid { width: 100%; max-width: 52rem; border-collapse: collapse; margin: 1.75rem 0 0; font-size: 0.9875rem; }
+.grid th, .grid td { text-align: left; vertical-align: top; padding: 0.8rem 1rem 0.8rem 0; border-bottom: 1px solid var(--humus); }
+.grid thead th { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ash); font-weight: 400; }
+.grid tbody th { font-family: "Archivo", sans-serif; font-stretch: 90%; font-weight: 600; color: var(--ochre-light); white-space: nowrap; }
+.manifesto .movement { max-width: var(--measure); margin: 0 0 2.75rem; font-size: 1.1875rem; }
+.manifesto .movement p { margin: 0 0 0.9rem; }
+.manifesto .num { font-family: "Archivo", sans-serif; font-weight: 600; color: var(--ochre-light); font-size: 1rem; letter-spacing: 0.06em; }
+.manifesto strong { font-family: "Archivo", sans-serif; font-stretch: 90%; font-weight: 640; color: var(--ochre-light); }
+.cta .actions { margin: 1.5rem 0 0.5rem; }
+.cta .actions a.button { margin-top: 0; }
+main > .ai-note { color: var(--ash); font-size: 0.875rem; padding-block: 2rem 1rem; }
+@media (max-width: 48rem) {
+  nav.main { order: 3; width: 100%; margin-left: 0; }
+  .split { grid-template-columns: 1fr; }
+  .grid tbody th { white-space: normal; }
+}
